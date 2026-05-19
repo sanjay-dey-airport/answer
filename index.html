@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ICSE Class VIII — Science Answer Key</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a2e;
+    --ink-soft: #3d3d5c;
+    --ink-faint: #7a7a9a;
+    --paper: #f7f5f0;
+    --cream: #edeae2;
+    --rule: #d4cfc4;
+    --accent: #c0392b;
+    --accent-gold: #b8860b;
+    --accent-teal: #0e7c7b;
+    --correct-bg: #eaf7f4;
+    --correct-border: #0e7c7b;
+    --section-a: #c0392b;
+    --section-b: #0e7c7b;
+    --section-c: #6c3483;
+    --shadow: 0 2px 16px rgba(26,26,46,0.08), 0 1px 4px rgba(26,26,46,0.05);
+    --shadow-hover: 0 8px 32px rgba(26,26,46,0.13), 0 2px 8px rgba(26,26,46,0.08);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-weight: 300;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(192,57,43,0.04) 0%, transparent 70%),
+      url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c0392b' fill-opacity='0.018'%3E%3Ccircle cx='30' cy='30' r='1'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  /* ── HEADER ── */
+  header {
+    text-align: center;
+    padding: 56px 24px 40px;
+    position: relative;
+  }
+  header::after {
+    content: '';
+    display: block;
+    width: 120px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--accent), var(--accent-gold), var(--accent), transparent);
+    margin: 28px auto 0;
+  }
+  .board-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+    opacity: 0.85;
+  }
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: clamp(26px, 5vw, 44px);
+    line-height: 1.15;
+    color: var(--ink);
+    letter-spacing: -0.5px;
+  }
+  header h1 span { color: var(--accent); }
+  .subtitle {
+    margin-top: 10px;
+    font-size: 15px;
+    color: var(--ink-faint);
+    font-style: italic;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-top: 22px;
+    flex-wrap: wrap;
+  }
+  .meta-item {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    border: 1px solid var(--rule);
+    padding: 6px 14px;
+    background: white;
+    border-radius: 2px;
+  }
+
+  /* ── PROGRESS BAR ── */
+  .progress-wrap {
+    max-width: 820px;
+    margin: 0 auto 40px;
+    padding: 0 24px;
+  }
+  .progress-label {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 8px;
+  }
+  .progress-track {
+    height: 4px;
+    background: var(--cream);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent), var(--accent-gold));
+    border-radius: 2px;
+    width: 0%;
+    transition: width 0.5s cubic-bezier(0.4,0,0.2,1);
+  }
+
+  /* ── MAIN CONTAINER ── */
+  main { max-width: 820px; margin: 0 auto; padding: 0 24px 64px; }
+
+  /* ── SECTION HEADER ── */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 48px 0 24px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid;
+  }
+  .section-header.sec-a { border-color: var(--section-a); }
+  .section-header.sec-b { border-color: var(--section-b); }
+  .section-header.sec-c { border-color: var(--section-c); }
+
+  .section-badge {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 5px 14px;
+    border-radius: 2px;
+    color: white;
+    white-space: nowrap;
+  }
+  .sec-a .section-badge { background: var(--section-a); }
+  .sec-b .section-badge { background: var(--section-b); }
+  .sec-c .section-badge { background: var(--section-c); }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .section-marks {
+    margin-left: auto;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--ink-faint);
+    letter-spacing: 1px;
+    white-space: nowrap;
+  }
+
+  /* ── QUESTION CARD ── */
+  .q-card {
+    background: white;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: box-shadow 0.25s ease, transform 0.2s ease;
+  }
+  .q-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-1px);
+  }
+  .q-card.revealed {
+    border-color: var(--correct-border);
+    border-left: 3px solid var(--correct-border);
+  }
+
+  .q-top {
+    display: flex;
+    align-items: flex-start;
+    padding: 20px 24px;
+    gap: 16px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .q-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    background: var(--ink);
+    min-width: 38px;
+    height: 38px;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    letter-spacing: 0.5px;
+  }
+  .sec-a-card .q-num { background: var(--section-a); }
+  .sec-b-card .q-num { background: var(--section-b); }
+  .sec-c-card .q-num { background: var(--section-c); }
+
+  .q-text {
+    flex: 1;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--ink);
+    padding-top: 8px;
+    font-weight: 400;
+  }
+
+  .q-marks {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--ink-faint);
+    letter-spacing: 1px;
+    padding-top: 10px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* ── SHOW ANSWER BUTTON ── */
+  .q-action {
+    padding: 0 24px 20px;
+  }
+  .btn-reveal {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: transparent;
+    border: 1.5px solid var(--accent);
+    padding: 8px 18px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-weight: 500;
+  }
+  .btn-reveal:hover {
+    background: var(--accent);
+    color: white;
+  }
+  .btn-reveal.revealed {
+    background: var(--correct-border);
+    border-color: var(--correct-border);
+    color: white;
+  }
+  .btn-reveal svg {
+    width: 13px; height: 13px;
+    transition: transform 0.3s ease;
+  }
+  .btn-reveal.revealed svg { transform: rotate(180deg); }
+
+  /* ── ANSWER PANEL ── */
+  .answer-panel {
+    display: none;
+    border-top: 1px solid var(--rule);
+    background: var(--correct-bg);
+    padding: 22px 24px 24px;
+    animation: slideDown 0.3s cubic-bezier(0.4,0,0.2,1);
+  }
+  .answer-panel.show { display: block; }
+
+  @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .answer-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--correct-border);
+    margin-bottom: 12px;
+    font-weight: 500;
+  }
+
+  .answer-content {
+    font-size: 14.5px;
+    line-height: 1.75;
+    color: var(--ink);
+  }
+  .answer-content strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .answer-content .answer-main {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--correct-border);
+    margin-bottom: 10px;
+  }
+  .answer-content .reason {
+    background: rgba(14,124,123,0.07);
+    border-left: 3px solid var(--correct-border);
+    padding: 10px 14px;
+    border-radius: 0 2px 2px 0;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.7;
+    margin-top: 10px;
+  }
+  .answer-content .reason em {
+    display: block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 5px;
+    font-style: normal;
+  }
+
+  /* ── TABLES ── */
+  .ans-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 13.5px;
+  }
+  .ans-table th {
+    background: rgba(14,124,123,0.12);
+    color: var(--ink);
+    font-weight: 600;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 9px 14px;
+    text-align: left;
+    border-bottom: 2px solid var(--correct-border);
+  }
+  .ans-table td {
+    padding: 8px 14px;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+    line-height: 1.6;
+  }
+  .ans-table tr:last-child td { border-bottom: none; }
+  .ans-table tr:nth-child(even) td { background: rgba(14,124,123,0.04); }
+
+  /* ── FORMULA BOX ── */
+  .formula-box {
+    background: var(--ink);
+    color: #f0ede8;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    padding: 14px 18px;
+    border-radius: 3px;
+    margin: 12px 0;
+    line-height: 1.8;
+    letter-spacing: 0.3px;
+  }
+  .formula-box .result {
+    color: #f4d03f;
+    font-weight: 500;
+  }
+
+  /* ── STATE DIAGRAM ── */
+  .state-diagram {
+    background: var(--ink);
+    border-radius: 4px;
+    padding: 24px;
+    margin: 14px 0;
+    overflow-x: auto;
+  }
+  .state-diagram svg { display: block; margin: 0 auto; }
+
+  /* ── POINTS LIST ── */
+  .points-list {
+    list-style: none;
+    margin: 10px 0;
+  }
+  .points-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 5px 0;
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.65;
+  }
+  .points-list li::before {
+    content: '▸';
+    color: var(--correct-border);
+    font-size: 12px;
+    margin-top: 3px;
+    flex-shrink: 0;
+  }
+
+  /* ── MARKING SCHEME ── */
+  .marking {
+    margin-top: 14px;
+    padding: 8px 14px;
+    background: rgba(184,134,11,0.08);
+    border-left: 3px solid var(--accent-gold);
+    border-radius: 0 2px 2px 0;
+    font-size: 12.5px;
+    color: var(--ink-faint);
+    font-style: italic;
+  }
+
+  /* ── REVEAL ALL ── */
+  .reveal-all-wrap {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 12px;
+  }
+  .btn-reveal-all {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: var(--ink);
+    color: var(--paper);
+    border: none;
+    padding: 9px 18px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+  }
+  .btn-reveal-all:hover { opacity: 0.8; }
+
+  /* ── TEACHER NOTE ── */
+  .teacher-note {
+    max-width: 820px;
+    margin: 32px auto 0;
+    padding: 0 24px 64px;
+  }
+  .teacher-note-inner {
+    background: #fffdf7;
+    border: 1px dashed var(--accent-gold);
+    border-radius: 4px;
+    padding: 22px 26px;
+  }
+  .teacher-note-inner h3 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    margin-bottom: 12px;
+  }
+  .teacher-note-inner ul {
+    list-style: none;
+    font-size: 13.5px;
+    line-height: 1.8;
+    color: var(--ink-soft);
+  }
+  .teacher-note-inner ul li::before { content: '• '; color: var(--accent-gold); }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 24px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--rule);
+  }
+
+  @media (max-width: 600px) {
+    .q-top { padding: 16px; }
+    .q-action { padding: 0 16px 16px; }
+    .answer-panel { padding: 18px 16px; }
+    .meta-strip { gap: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="board-label">ICSE Board Examination</div>
+  <h1>Class VIII <span>Science</span><br>Answer Key</h1>
+  <p class="subtitle">Matter · Physical Quantities and Measurement</p>
+  <div class="meta-strip">
+    <span class="meta-item">Total Marks: 30</span>
+    <span class="meta-item">3 Sections</span>
+    <span class="meta-item">19 Questions</span>
+  </div>
+</header>
+
+<div class="progress-wrap">
+  <div class="progress-label">
+    <span>Answers Revealed</span>
+    <span id="progress-text">0 / 19</span>
+  </div>
+  <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+</div>
+
+<main>
+
+  <!-- ═══════════════════ SECTION A ═══════════════════ -->
+  <div class="section-header sec-a">
+    <span class="section-badge">Section A</span>
+    <span class="section-title">Multiple Choice Questions</span>
+    <span class="section-marks">10 Marks</span>
+  </div>
+
+  <div class="reveal-all-wrap">
+    <button class="btn-reveal-all" onclick="revealSection('a')">Reveal Section A</button>
+  </div>
+
+  <!-- Q1 -->
+  <div class="q-card sec-a-card" data-section="a" id="card-1">
+    <div class="q-top">
+      <div class="q-num">Q1</div>
+      <div class="q-text">Which of the following is <strong>NOT</strong> a property of matter?</div>
+      <div class="q-marks">1 Mark</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(1, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-1">
+      <div class="answer-label">✦ Correct Answer</div>
+      <div class="answer-content">
+        <div class="answer-main">(iii) Matter can travel at the speed of light</div>
+        <div class="reason"><em>Reason</em>Matter has mass, occupies space, and is made of particles. Only massless entities like photons travel at the speed of light — matter cannot.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q2 -->
+  <div class="q-card sec-a-card" data-section="a" id="card-2">
+    <div class="q-top">
+      <div class="q-num">Q2</div>
+      <div class="q-text">The SI unit of length is:</div>
+      <div class="q-marks">1 Mark</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(2, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-2">
+      <div class="answer-label">✦ Correct Answer</div>
+      <div class="answer-content">
+        <div class="answer-main">(ii) Metre (m)</div>
+        <div class="reason"><em>Reason</em>The metre is the base SI unit of length as defined by the International System of Units (SI).</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q3 -->
+  <div class="q-card sec-a-card" data-section="a" id="card-3">
+    <div class="q-top">
+      <div class="q-num">Q3</div>
+      <div class="q-text">Which change of state involves a solid directly converting into a gas?</div>
+      <div class="q-marks">1 Mark</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(3, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-3">
+      <div class="answer-label">✦ Correct Answer</div>
+      <div class="answer-content">
+        <div class="answer-main">(iii) Sublimation</div>
+        <div class="reason"><em>Reason</em>Sublimation is the process where a solid converts directly into vapour/gas without passing through the liquid state. Examples: Camphor, dry ice (solid CO₂), iodine crystals.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q4 -->
+  <div class="q-card sec-a-card" data-section="a" id="card-4">
+    <div class="q-top">
+      <div class="q-num">Q4</div>
+      <div class="q-text">A vernier calliper is used to measure:</div>
+      <div class="q-marks">1 Mark</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(4, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-4">
+      <div class="answer-label">✦ Correct Answer</div>
+      <div class="answer-content">
+        <div class="answer-main">(ii) Small lengths with high precision</div>
+        <div class="reason"><em>Reason</em>A vernier calliper measures small lengths (internal/external diameters, depths) accurately up to 0.01 cm (0.1 mm).</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q5 -->
+  <div class="q-card sec-a-card" data-section="a" id="card-5">
+    <div class="q-top">
+      <div class="q-num">Q5</div>
+      <div class="q-text">The density of a substance is defined as:</div>
+      <div class="q-marks">1 Mark</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(5, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-5">
+      <div class="answer-label">✦ Correct Answer</div>
+      <div class="answer-content">
+        <div class="answer-main">(iii) Mass / Volume</div>
+        <div class="reason"><em>Reason</em>Density (ρ) = Mass (m) / Volume (V). SI unit: kg/m³ (or g/cm³ in CGS).</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q6 -->
+  <div class="q-card sec-a-card" data-section="a" id="card-6">
+    <div class="q-top">
+      <div class="q-num">Q6</div>
+      <div class="q-text">Which of the following is an example of a <strong>derived unit</strong>?</div>
+      <div class="q-marks">1 Mark</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(6, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-6">
+      <div class="answer-label">✦ Correct Answer</div>
+      <div class="answer-content">
+        <div class="answer-main">(iii) Newton (kg·m/s²)</div>
+        <div class="reason"><em>Reason</em>The Newton is derived from fundamental units — kilogram, metre, and second. kg, m, and s are themselves fundamental (base) units.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q7 -->
+  <div class="q-card sec-a-card" data-section="a" id="card-7">
+    <div class="q-top">
+      <div class="q-num">Q7</div>
+      <div class="q-text">During which process does a liquid absorb latent heat and convert to gas?</div>
+      <div class="q-marks">1 Mark</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(7, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-7">
+      <div class="answer-label">✦ Correct Answer</div>
+      <div class="answer-content">
+        <div class="answer-main">(iii) Vaporisation</div>
+        <div class="reason"><em>Reason</em>During vaporisation (boiling/evaporation), a liquid absorbs latent heat of vaporisation and converts into the gaseous state.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q8 -->
+  <div class="q-card sec-a-card" data-section="a" id="card-8">
+    <div class="q-top">
+      <div class="q-num">Q8</div>
+      <div class="q-text">Least count of a measuring instrument refers to:</div>
+      <div class="q-marks">1 Mark</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(8, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-8">
+      <div class="answer-label">✦ Correct Answer</div>
+      <div class="answer-content">
+        <div class="answer-main">(ii) The smallest measurement it can record</div>
+        <div class="reason"><em>Reason</em>Least Count = 1 Main Scale Division − 1 Vernier Scale Division. It is the smallest value that can be accurately measured by the instrument.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q9 -->
+  <div class="q-card sec-a-card" data-section="a" id="card-9">
+    <div class="q-top">
+      <div class="q-num">Q9</div>
+      <div class="q-text">Which state of matter has a <strong>definite volume</strong> but <strong>no definite shape</strong>?</div>
+      <div class="q-marks">1 Mark</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(9, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-9">
+      <div class="answer-label">✦ Correct Answer</div>
+      <div class="answer-content">
+        <div class="answer-main">(iv) Liquid</div>
+        <div class="reason"><em>Reason</em>Liquids have a fixed volume but take the shape of their container. Solids have both fixed shape and volume; gases have neither.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q10 -->
+  <div class="q-card sec-a-card" data-section="a" id="card-10">
+    <div class="q-top">
+      <div class="q-num">Q10</div>
+      <div class="q-text">The mass of a body is measured using a:</div>
+      <div class="q-marks">1 Mark</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(10, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-10">
+      <div class="answer-label">✦ Correct Answer</div>
+      <div class="answer-content">
+        <div class="answer-main">(ii) Physical balance or electronic balance</div>
+        <div class="reason"><em>Reason</em>A physical/beam balance or electronic balance compares/measures mass directly. A spring balance measures weight (force), not mass.</div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════ SECTION B ═══════════════════ -->
+  <div class="section-header sec-b">
+    <span class="section-badge">Section B</span>
+    <span class="section-title">Short Answer Questions</span>
+    <span class="section-marks">10 Marks</span>
+  </div>
+
+  <div class="reveal-all-wrap">
+    <button class="btn-reveal-all" onclick="revealSection('b')">Reveal Section B</button>
+  </div>
+
+  <!-- Q11 -->
+  <div class="q-card sec-b-card" data-section="b" id="card-11">
+    <div class="q-top">
+      <div class="q-num">Q11</div>
+      <div class="q-text">Define matter. Name the three common states of matter and give one example of each.</div>
+      <div class="q-marks">2 Marks</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(11, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-11">
+      <div class="answer-label">✦ Model Answer</div>
+      <div class="answer-content">
+        <p><strong>Definition:</strong> Matter is anything that has mass and occupies space (volume). All physical substances around us are made of matter.</p>
+        <table class="ans-table" style="margin-top:14px">
+          <thead><tr><th>State</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Solid</strong></td><td>Ice, iron, wood</td></tr>
+            <tr><td><strong>Liquid</strong></td><td>Water, milk, mercury</td></tr>
+            <tr><td><strong>Gas</strong></td><td>Oxygen, steam, air</td></tr>
+          </tbody>
+        </table>
+        <div class="marking">Award 1 mark for correct definition + 1 mark for all three states with correct examples.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q12 -->
+  <div class="q-card sec-b-card" data-section="b" id="card-12">
+    <div class="q-top">
+      <div class="q-num">Q12</div>
+      <div class="q-text">Distinguish between fundamental quantities and derived quantities. Give one example of each.</div>
+      <div class="q-marks">2 Marks</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(12, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-12">
+      <div class="answer-label">✦ Model Answer</div>
+      <div class="answer-content">
+        <table class="ans-table">
+          <thead><tr><th>Fundamental Quantities</th><th>Derived Quantities</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Basic, independent quantities that cannot be expressed in terms of other quantities. There are 7 in the SI system.<br><em>Example: Length (m), Mass (kg), Time (s)</em></td>
+              <td>Quantities obtained from fundamental quantities using mathematical relationships.<br><em>Example: Speed = Distance/Time (m/s), Force = Mass × Acceleration (N), Area = L × B (m²)</em></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="marking">Award 1 mark for each correct definition with example.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q13 -->
+  <div class="q-card sec-b-card" data-section="b" id="card-13">
+    <div class="q-top">
+      <div class="q-num">Q13</div>
+      <div class="q-text">Explain the process of evaporation. State any two factors that affect the rate of evaporation.</div>
+      <div class="q-marks">2 Marks</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(13, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-13">
+      <div class="answer-label">✦ Model Answer</div>
+      <div class="answer-content">
+        <p><strong>Evaporation:</strong> The process by which a liquid converts into vapour at any temperature below its boiling point, from the surface of the liquid. Particles at the surface with higher kinetic energy escape into the atmosphere.</p>
+        <p style="margin-top:12px"><strong>Two factors affecting rate of evaporation:</strong></p>
+        <ul class="points-list">
+          <li><strong>Temperature:</strong> Higher temperature → faster evaporation, as more particles gain enough kinetic energy to escape.</li>
+          <li><strong>Surface Area:</strong> Larger surface area → faster evaporation, as more liquid particles are exposed to the atmosphere.</li>
+        </ul>
+        <div class="marking">Other valid factors: wind speed / humidity. Award 1 mark for explanation + 1 mark for any two correct factors.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q14 -->
+  <div class="q-card sec-b-card" data-section="b" id="card-14">
+    <div class="q-top">
+      <div class="q-num">Q14</div>
+      <div class="q-text">What is meant by the least count of a vernier calliper? If the main scale reading is 2.3 cm and the vernier scale reading is 0.07 cm, what is the final reading?</div>
+      <div class="q-marks">2 Marks</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(14, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-14">
+      <div class="answer-label">✦ Model Answer</div>
+      <div class="answer-content">
+        <p><strong>Least Count:</strong> The smallest length that can be accurately measured by the instrument.</p>
+        <div class="formula-box">LC = 1 MSD − 1 VSD
+Standard LC of vernier calliper = 0.01 cm = 0.1 mm</div>
+        <p style="margin-bottom:8px"><strong>Calculation:</strong></p>
+        <div class="formula-box">Main Scale Reading (MSR)    = 2.30 cm
+Vernier Scale Reading (VSR) = 0.07 cm
+─────────────────────────────────────
+Final Reading = MSR + VSR
+             = 2.30 + 0.07
+             = <span class="result">2.37 cm</span></div>
+        <div class="marking">Award 1 mark for correct definition + 1 mark for correct calculation.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q15 -->
+  <div class="q-card sec-b-card" data-section="b" id="card-15">
+    <div class="q-top">
+      <div class="q-num">Q15</div>
+      <div class="q-text">State the SI unit and symbol for the following quantities: (a) Mass &nbsp; (b) Time &nbsp; (c) Temperature &nbsp; (d) Electric Current</div>
+      <div class="q-marks">2 Marks</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(15, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-15">
+      <div class="answer-label">✦ Model Answer</div>
+      <div class="answer-content">
+        <table class="ans-table">
+          <thead><tr><th>Quantity</th><th>SI Unit</th><th>Symbol</th></tr></thead>
+          <tbody>
+            <tr><td>Mass</td><td>Kilogram</td><td><strong>kg</strong></td></tr>
+            <tr><td>Time</td><td>Second</td><td><strong>s</strong></td></tr>
+            <tr><td>Temperature</td><td>Kelvin</td><td><strong>K</strong></td></tr>
+            <tr><td>Electric Current</td><td>Ampere</td><td><strong>A</strong></td></tr>
+          </tbody>
+        </table>
+        <div class="marking">Award ½ mark each for all four correct answers.</div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════ SECTION C ═══════════════════ -->
+  <div class="section-header sec-c">
+    <span class="section-badge">Section C</span>
+    <span class="section-title">Long Answer Questions</span>
+    <span class="section-marks">10 Marks</span>
+  </div>
+
+  <div class="reveal-all-wrap">
+    <button class="btn-reveal-all" onclick="revealSection('c')">Reveal Section C</button>
+  </div>
+
+  <!-- Q16 -->
+  <div class="q-card sec-c-card" data-section="c" id="card-16">
+    <div class="q-top">
+      <div class="q-num">Q16</div>
+      <div class="q-text">
+        (a) Draw a labelled diagram showing interconversion of states of matter.<br>
+        (b) Define latent heat and explain why we feel cooler under a fan after coming out of water.
+      </div>
+      <div class="q-marks">3 Marks</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(16, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-16">
+      <div class="answer-label">✦ Model Answer</div>
+      <div class="answer-content">
+        <p style="margin-bottom:10px"><strong>(a) Interconversion of States of Matter:</strong></p>
+        <div class="state-diagram">
+          <svg viewBox="0 0 520 280" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="'JetBrains Mono', monospace">
+            <!-- State circles -->
+            <circle cx="100" cy="80" r="46" fill="#c0392b" opacity="0.9"/>
+            <text x="100" y="75" text-anchor="middle" fill="white" font-size="14" font-weight="bold">SOLID</text>
+            <text x="100" y="92" text-anchor="middle" fill="white" font-size="10" opacity="0.8">Ice, Iron</text>
+
+            <circle cx="420" cy="80" r="46" fill="#0e7c7b" opacity="0.9"/>
+            <text x="420" y="75" text-anchor="middle" fill="white" font-size="14" font-weight="bold">LIQUID</text>
+            <text x="420" y="92" text-anchor="middle" fill="white" font-size="10" opacity="0.8">Water, Milk</text>
+
+            <circle cx="260" cy="230" r="46" fill="#6c3483" opacity="0.9"/>
+            <text x="260" y="225" text-anchor="middle" fill="white" font-size="14" font-weight="bold">GAS</text>
+            <text x="260" y="242" text-anchor="middle" fill="white" font-size="10" opacity="0.8">Steam, Air</text>
+
+            <!-- Arrows -->
+            <!-- Solid → Liquid: Melting -->
+            <line x1="147" y1="68" x2="373" y2="68" stroke="#f4d03f" stroke-width="1.5"/>
+            <polygon points="373,64 382,68 373,72" fill="#f4d03f"/>
+            <text x="260" y="58" text-anchor="middle" fill="#f4d03f" font-size="10">Melting / Fusion</text>
+
+            <!-- Liquid → Solid: Freezing -->
+            <line x1="373" y1="92" x2="147" y2="92" stroke="#85c1e9" stroke-width="1.5"/>
+            <polygon points="147,88 138,92 147,96" fill="#85c1e9"/>
+            <text x="260" y="108" text-anchor="middle" fill="#85c1e9" font-size="10">Freezing / Solidification</text>
+
+            <!-- Liquid → Gas: Vaporisation -->
+            <line x1="400" y1="123" x2="293" y2="192" stroke="#f4d03f" stroke-width="1.5"/>
+            <polygon points="293,192 284,196 289,186" fill="#f4d03f"/>
+            <text x="388" y="172" text-anchor="middle" fill="#f4d03f" font-size="10">Vaporisation</text>
+
+            <!-- Gas → Liquid: Condensation -->
+            <line x1="278" y1="186" x2="408" y2="120" stroke="#85c1e9" stroke-width="1.5"/>
+            <polygon points="408,120 417,116 412,126" fill="#85c1e9"/>
+            <text x="320" y="140" text-anchor="middle" fill="#85c1e9" font-size="10">Condensation</text>
+
+            <!-- Solid → Gas: Sublimation -->
+            <line x1="120" y1="122" x2="228" y2="192" stroke="#f4d03f" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <polygon points="228,192 219,196 224,186" fill="#f4d03f"/>
+            <text x="148" y="175" text-anchor="middle" fill="#f4d03f" font-size="10">Sublimation</text>
+
+            <!-- Gas → Solid: Deposition -->
+            <line x1="215" y1="200" x2="112" y2="132" stroke="#85c1e9" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <polygon points="112,132 103,128 108,138" fill="#85c1e9"/>
+            <text x="140" y="220" text-anchor="middle" fill="#85c1e9" font-size="10">Deposition</text>
+
+            <!-- Legend -->
+            <line x1="30" y1="270" x2="55" y2="270" stroke="#f4d03f" stroke-width="1.5"/>
+            <text x="60" y="274" fill="#ccc" font-size="9">Heat absorbed</text>
+            <line x1="160" y1="270" x2="185" y2="270" stroke="#85c1e9" stroke-width="1.5"/>
+            <text x="190" y="274" fill="#ccc" font-size="9">Heat released</text>
+            <line x1="310" y1="270" x2="335" y2="270" stroke="#ccc" stroke-width="1.5" stroke-dasharray="4,2"/>
+            <text x="340" y="274" fill="#ccc" font-size="9">Direct</text>
+          </svg>
+        </div>
+
+        <p style="margin-top:18px; margin-bottom:10px"><strong>(b) Latent Heat:</strong></p>
+        <p>Latent heat is the amount of heat energy absorbed or released by a substance during a change of state, at <em>constant temperature</em>. It does not cause a rise in temperature — it is "hidden" (latent) and is used to overcome intermolecular forces.</p>
+        <div class="reason" style="margin-top:12px">
+          <em>Why we feel cooler under a fan after coming out of water</em>
+          The moving air from the fan increases the rate of evaporation of water from the skin surface. During evaporation, water particles absorb <strong>latent heat of vaporisation</strong> from our skin. This loss of heat from the skin makes us feel cooler.
+        </div>
+        <div class="marking">Award 1½ marks for diagram + 1½ marks for latent heat explanation.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q17 -->
+  <div class="q-card sec-c-card" data-section="c" id="card-17">
+    <div class="q-top">
+      <div class="q-num">Q17</div>
+      <div class="q-text">A rectangular block: Length = 8 cm, Breadth = 5 cm, Height = 3 cm, Mass = 360 g.<br>
+        (a) Find its volume. &nbsp; (b) Calculate its density. &nbsp; (c) Will it sink or float in water?
+      </div>
+      <div class="q-marks">3 Marks</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(17, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-17">
+      <div class="answer-label">✦ Model Answer</div>
+      <div class="answer-content">
+        <p style="margin-bottom:8px"><strong>(a) Volume:</strong></p>
+        <div class="formula-box">Volume = Length × Breadth × Height
+       = 8 cm × 5 cm × 3 cm
+       = <span class="result">120 cm³</span></div>
+
+        <p style="margin-bottom:8px; margin-top:14px"><strong>(b) Density:</strong></p>
+        <div class="formula-box">Density (ρ) = Mass / Volume
+           = 360 g ÷ 120 cm³
+           = <span class="result">3 g/cm³</span></div>
+
+        <p style="margin-bottom:8px; margin-top:14px"><strong>(c) Sink or Float?</strong></p>
+        <div class="formula-box">Density of block = <span class="result">3 g/cm³</span>
+Density of water = 1 g/cm³
+
+Since 3 g/cm³ &gt; 1 g/cm³ → The block will <span class="result">SINK</span></div>
+        <div class="reason"><em>Reason</em>An object sinks when its density is greater than the density of the liquid, because the upthrust (buoyant force) is insufficient to support its weight.</div>
+        <div class="marking">Award 1 mark per sub-part: (a) volume, (b) density, (c) conclusion with reason.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q18 -->
+  <div class="q-card sec-c-card" data-section="c" id="card-18">
+    <div class="q-top">
+      <div class="q-num">Q18</div>
+      <div class="q-text">
+        (a) What is Brownian motion? Describe an activity demonstrating it.<br>
+        (b) How does Brownian motion provide evidence for particle nature of matter?<br>
+        (c) State one difference between particle arrangement in solid and gas.
+      </div>
+      <div class="q-marks">3 Marks</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(18, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-18">
+      <div class="answer-label">✦ Model Answer</div>
+      <div class="answer-content">
+        <p><strong>(a) Brownian Motion:</strong> The random, zig-zag motion of small particles (like pollen grains, smoke particles) suspended in a fluid (liquid or gas), caused by continuous collisions with the moving molecules of the fluid.</p>
+        <p style="margin-top:10px"><strong>Smoke Cell Experiment:</strong></p>
+        <ul class="points-list">
+          <li>Fill a glass cell with smoke and illuminate it with a beam of light from the side.</li>
+          <li>Observe under a microscope.</li>
+          <li>Smoke particles appear as tiny bright specks moving in a random, irregular zig-zag path — this is Brownian motion.</li>
+        </ul>
+
+        <p style="margin-top:14px"><strong>(b) Evidence for Particle Nature:</strong> Brownian motion shows that matter is made of tiny, invisible particles (molecules) in constant random motion. The erratic movement of large smoke particles is caused by unequal bombardment from smaller, faster-moving air molecules. Since air molecules cannot be seen but their effect is visible, this proves matter consists of tiny moving particles.</p>
+
+        <p style="margin-top:14px"><strong>(c) Particle Arrangement:</strong></p>
+        <table class="ans-table">
+          <thead><tr><th>Solid</th><th>Gas</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Particles closely packed in an orderly, fixed pattern. They can only vibrate about their fixed positions.</td>
+              <td>Particles are very far apart, arranged randomly with large spaces between them. They move freely and rapidly in all directions.</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="marking">Award 1 mark per sub-part.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q19 -->
+  <div class="q-card sec-c-card" data-section="c" id="card-19">
+    <div class="q-top">
+      <div class="q-num">Q19</div>
+      <div class="q-text">
+        (a) Convert 5.6 km into metres.<br>
+        (b) Express the diameter of a wire (0.52 mm) in metres in scientific notation.<br>
+        (c) Name the instrument used to measure very small lengths such as the thickness of a glass slab.
+      </div>
+      <div class="q-marks">3 Marks</div>
+    </div>
+    <div class="q-action">
+      <button class="btn-reveal" onclick="toggleAnswer(19, this)">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        Show Answer
+      </button>
+    </div>
+    <div class="answer-panel" id="ans-19">
+      <div class="answer-label">✦ Model Answer</div>
+      <div class="answer-content">
+        <p style="margin-bottom:8px"><strong>(a) Convert 5.6 km to metres:</strong></p>
+        <div class="formula-box">1 km = 1000 m
+5.6 km = 5.6 × 1000 = <span class="result">5600 m  (5.6 × 10³ m)</span></div>
+
+        <p style="margin-bottom:8px; margin-top:14px"><strong>(b) 0.52 mm in scientific notation (metres):</strong></p>
+        <div class="formula-box">1 mm = 10⁻³ m
+0.52 mm = 0.52 × 10⁻³ m
+        = <span class="result">5.2 × 10⁻⁴ m</span></div>
+
+        <p style="margin-top:14px"><strong>(c) Instrument:</strong></p>
+        <div class="reason"><em>Answer</em><strong>Screw Gauge (Micrometer Screw Gauge)</strong> — it can measure lengths up to 0.01 mm (least count = 0.001 cm).</div>
+        <div class="marking">Award 1 mark per sub-part. For (a) and (b), award partial marks for correct method even if arithmetic error.</div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- Teacher Note -->
+<div class="teacher-note">
+  <div class="teacher-note-inner">
+    <h3>📋 Note for Teachers</h3>
+    <ul>
+      <li>Full marks should be awarded only if the student's answer is complete and clearly explained.</li>
+      <li>For numerical questions (Q14, Q17, Q19), award partial marks for correct method even if the final answer is wrong due to arithmetic errors.</li>
+      <li>For diagram-based questions (Q16a), award marks based on correct labelling and direction of arrows even if the diagram is not perfectly drawn.</li>
+    </ul>
+  </div>
+</div>
+
+<footer>ICSE Class VIII &nbsp;·&nbsp; Science Answer Key &nbsp;·&nbsp; Matter & Physical Quantities</footer>
+
+<script>
+  const revealed = new Set();
+  const total = 19;
+
+  function toggleAnswer(n, btn) {
+    const panel = document.getElementById('ans-' + n);
+    const card = document.getElementById('card-' + n);
+    const isOpen = panel.classList.contains('show');
+
+    if (isOpen) {
+      panel.classList.remove('show');
+      btn.classList.remove('revealed');
+      btn.innerHTML = `<svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg> Show Answer`;
+      card.classList.remove('revealed');
+      revealed.delete(n);
+    } else {
+      panel.classList.add('show');
+      btn.classList.add('revealed');
+      btn.innerHTML = `<svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg> Hide Answer`;
+      card.classList.add('revealed');
+      revealed.add(n);
+    }
+    updateProgress();
+  }
+
+  function revealSection(sec) {
+    const cards = document.querySelectorAll('[data-section="' + sec + '"]');
+    cards.forEach(card => {
+      const id = parseInt(card.id.replace('card-', ''));
+      const panel = document.getElementById('ans-' + id);
+      const btn = card.querySelector('.btn-reveal');
+      if (!panel.classList.contains('show')) {
+        panel.classList.add('show');
+        btn.classList.add('revealed');
+        btn.innerHTML = `<svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 100 10A5 5 0 008 3zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7zM8 6a2 2 0 100 4 2 2 0 000-4z"/></svg> Hide Answer`;
+        card.classList.add('revealed');
+        revealed.add(id);
+      }
+    });
+    updateProgress();
+  }
+
+  function updateProgress() {
+    const count = revealed.size;
+    document.getElementById('progress-text').textContent = count + ' / ' + total;
+    document.getElementById('progress-fill').style.width = (count / total * 100) + '%';
+  }
+</script>
+</body>
+</html>
