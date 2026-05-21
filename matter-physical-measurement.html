@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 8 Science Olympiad – Answer Key</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Exo+2:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050a14;--card-bg:rgba(10,20,40,0.85);--border:rgba(100,200,255,0.15);--ga:#00d4ff;--gb:#7b2fff;--gc:#ff6b35;--gd:#00ff9d;--text:#d0e8ff;--muted:#6a8aaa;--correct:#00ff9d;--mark-bg:rgba(0,255,157,0.07)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Exo 2',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden;position:relative}
+#stars{position:fixed;inset:0;z-index:0;pointer-events:none}
+.nebula{position:fixed;border-radius:50%;filter:blur(120px);opacity:.1;pointer-events:none;z-index:0;animation:drift 20s ease-in-out infinite alternate}
+.n1{width:600px;height:600px;background:#00d4ff;top:-200px;left:-150px}
+.n2{width:500px;height:500px;background:#7b2fff;bottom:-100px;right:-100px;animation-delay:-10s}
+.n3{width:350px;height:350px;background:#ff6b35;top:40%;left:55%;animation-delay:-6s}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(30px,20px) scale(1.08)}}
+
+header{position:relative;z-index:10;text-align:center;padding:3rem 2rem 2rem;border-bottom:1px solid var(--border);background:linear-gradient(180deg,rgba(0,212,255,.06) 0%,transparent 100%)}
+.badge{display:inline-block;font-family:'Orbitron',monospace;font-size:.65rem;letter-spacing:.25em;color:var(--ga);border:1px solid var(--ga);padding:.35rem 1rem;border-radius:2px;margin-bottom:1rem;box-shadow:0 0 12px rgba(0,212,255,.3);animation:pb 3s ease-in-out infinite}
+@keyframes pb{0%,100%{box-shadow:0 0 12px rgba(0,212,255,.3)}50%{box-shadow:0 0 24px rgba(0,212,255,.6)}}
+header h1{font-family:'Orbitron',monospace;font-weight:900;font-size:clamp(1.5rem,4vw,2.7rem);background:linear-gradient(135deg,#00d4ff 0%,#fff 50%,#7b2fff 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1.2;letter-spacing:.02em;margin-bottom:.5rem}
+.hmeta{display:flex;gap:2rem;justify-content:center;flex-wrap:wrap;font-family:'Space Mono',monospace;font-size:.78rem;color:var(--muted);margin-top:1rem}
+.hmeta span{display:flex;align-items:center;gap:.4rem}
+.dot{width:6px;height:6px;border-radius:50%}
+
+#dash{position:sticky;top:0;z-index:20;background:rgba(5,10,20,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:.9rem 2rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.pblock{flex:1;min-width:180px}
+.plabel{font-family:'Space Mono',monospace;font-size:.68rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.4rem;display:flex;justify-content:space-between}
+.plabel span{color:var(--ga);font-weight:700}
+.pbwrap{height:6px;background:rgba(255,255,255,.06);border-radius:10px;overflow:hidden}
+.pbfill{height:100%;border-radius:10px;background:linear-gradient(90deg,#00d4ff,#7b2fff);width:0%;transition:width .6s cubic-bezier(.4,0,.2,1);box-shadow:0 0 8px rgba(0,212,255,.5);position:relative;overflow:hidden}
+.pbfill::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);animation:shimmer 2s infinite}
+@keyframes shimmer{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.spill{display:flex;flex-direction:column;align-items:center;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:8px;padding:.4rem 1rem;font-family:'Space Mono',monospace}
+.snum{font-size:1.2rem;font-weight:700;color:var(--ga)}
+.slbl{font-size:.6rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+#ravbtn{font-family:'Orbitron',monospace;font-size:.65rem;letter-spacing:.1em;background:transparent;border:1px solid var(--gb);color:var(--gb);padding:.5rem 1rem;border-radius:4px;cursor:pointer;transition:all .25s;white-space:nowrap}
+#ravbtn:hover{background:rgba(123,47,255,.15);box-shadow:0 0 14px rgba(123,47,255,.4)}
+
+#snav{display:flex;gap:.5rem;padding:1.5rem 2rem .5rem;position:relative;z-index:5;flex-wrap:wrap}
+.stab{font-family:'Space Mono',monospace;font-size:.72rem;padding:.45rem 1rem;border-radius:4px;border:1px solid transparent;cursor:pointer;transition:all .25s;background:rgba(255,255,255,.04);color:var(--muted)}
+.stab:hover{border-color:var(--ga);color:var(--ga)}
+.stab.active{color:#fff;border-color:var(--sc);background:rgba(255,255,255,.08);box-shadow:0 0 10px var(--sc)}
+.stab[data-s="all"]{--sc:#aaa}
+.stab[data-s="A"]{--sc:#00d4ff}
+.stab[data-s="B"]{--sc:#7b2fff}
+.stab[data-s="C"]{--sc:#ff6b35}
+.stab[data-s="D"]{--sc:#00ff9d}
+
+#content{position:relative;z-index:5;padding:1rem 2rem 4rem;max-width:900px;margin:0 auto}
+
+.sechdr{display:flex;align-items:center;gap:1rem;margin:2.5rem 0 1.5rem}
+.sechdr-line{flex:1;height:1px;background:linear-gradient(90deg,var(--sc2),transparent)}
+.sechdr h2{font-family:'Orbitron',monospace;font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--sc2);white-space:nowrap}
+.smbadge{font-family:'Space Mono',monospace;font-size:.65rem;padding:.25rem .6rem;border-radius:3px;border:1px solid var(--sc2);color:var(--sc2);opacity:.7}
+
+.qcard{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;margin-bottom:1.2rem;overflow:hidden;transition:border-color .3s,box-shadow .3s;animation:cin .4s ease both;position:relative}
+@keyframes cin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.qcard:hover{border-color:rgba(100,200,255,.3)}
+.qcard.revealed{border-color:rgba(0,255,157,.3);box-shadow:0 0 24px rgba(0,255,157,.06),0 4px 24px rgba(0,0,0,.4)}
+.qaccent{position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:12px 0 0 12px;background:var(--qc,var(--ga));opacity:.7}
+.qcard.revealed .qaccent{opacity:1;box-shadow:0 0 12px var(--qc,var(--ga))}
+
+.qhdr{display:flex;align-items:flex-start;gap:1rem;padding:1.2rem 1.4rem 1.2rem 1.6rem}
+.qnum{font-family:'Orbitron',monospace;font-weight:700;font-size:.78rem;color:var(--qc,var(--ga));min-width:36px;padding-top:2px;letter-spacing:.05em}
+.qtxt{flex:1;font-size:.95rem;line-height:1.65;color:var(--text)}
+.opt{margin-top:.4rem;color:var(--muted);font-size:.88rem;font-family:'Space Mono',monospace}
+.opt.hl{color:#e0c97a}
+.qrt{display:flex;flex-direction:column;align-items:flex-end;gap:.5rem}
+.qmk{font-family:'Space Mono',monospace;font-size:.68rem;color:var(--muted);white-space:nowrap}
+
+.sbtn{font-family:'Orbitron',monospace;font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--qc,var(--ga));color:var(--qc,var(--ga));background:transparent;padding:.35rem .8rem;border-radius:3px;cursor:pointer;transition:all .25s;white-space:nowrap;position:relative;overflow:hidden}
+.sbtn::before{content:'';position:absolute;inset:0;background:var(--qc,var(--ga));opacity:0;transition:opacity .25s}
+.sbtn:hover::before{opacity:.12}
+.sbtn:hover{box-shadow:0 0 12px var(--qc,var(--ga))}
+.sbtn span{position:relative;z-index:1}
+.revealed .sbtn{background:rgba(0,255,157,.08);border-color:var(--correct);color:var(--correct)}
+
+.qans{max-height:0;overflow:hidden;transition:max-height .55s cubic-bezier(.4,0,.2,1),opacity .4s ease;opacity:0}
+.qans.open{max-height:9999px;opacity:1}
+.qans-inner{padding:0 1.4rem 1.4rem 1.6rem;border-top:1px solid var(--border)}
+@keyframes apop{0%{transform:scale(.97);opacity:0}60%{transform:scale(1.01)}100%{transform:scale(1);opacity:1}}
+.qans.open .qans-inner{animation:apop .35s ease both}
+
+.albl{font-family:'Orbitron',monospace;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--correct);margin:1rem 0 .5rem;display:flex;align-items:center;gap:.5rem}
+.albl::after{content:'';flex:1;height:1px;background:rgba(0,255,157,.2)}
+.atxt{font-size:.92rem;line-height:1.7;color:#b0cce0;background:var(--mark-bg);border-radius:6px;padding:.8rem 1rem;border-left:2px solid var(--correct)}
+.atxt strong{color:var(--correct);font-weight:600}
+
+.elbl{font-family:'Orbitron',monospace;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ga);margin:1rem 0 .5rem;display:flex;align-items:center;gap:.5rem}
+.elbl::after{content:'';flex:1;height:1px;background:rgba(0,212,255,.15)}
+.etxt{font-size:.88rem;line-height:1.8;color:var(--muted);padding-left:.8rem;border-left:1px solid rgba(0,212,255,.2)}
+.etxt strong{color:#c0d8f0}
+.formula{font-family:'Space Mono',monospace;color:#e0c97a}
+
+.mlbl{font-family:'Orbitron',monospace;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gb);margin:1rem 0 .5rem;display:flex;align-items:center;gap:.5rem}
+.mlbl::after{content:'';flex:1;height:1px;background:rgba(123,47,255,.15)}
+.msch{font-family:'Space Mono',monospace;font-size:.78rem;line-height:1.7;color:#8070b0;padding-left:.8rem}
+.mpt{display:flex;gap:.5rem;margin-bottom:.35rem}
+.mval{color:var(--gd);font-weight:700;white-space:nowrap;min-width:90px}
+
+.diagram{font-family:'Space Mono',monospace;font-size:.73rem;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:6px;padding:.8rem 1rem;margin:.5rem 0;color:#a0b8cc;line-height:1.5;white-space:pre;overflow-x:auto}
+
+.secgrp{transition:opacity .25s}
+.secgrp.hidden{display:none}
+
+.burst{position:fixed;pointer-events:none;z-index:1000}
+.bp{position:absolute;width:6px;height:6px;border-radius:50%;animation:ba .8s ease-out forwards}
+@keyframes ba{to{transform:translate(var(--dx),var(--dy)) scale(0);opacity:0}}
+
+#cbanner{display:none;position:fixed;inset:0;z-index:100;background:rgba(5,10,20,.95);backdrop-filter:blur(20px);align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:2rem;animation:fi .5s ease}
+#cbanner.show{display:flex}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+#cbanner h2{font-family:'Orbitron',monospace;font-size:clamp(1.5rem,4vw,3rem);background:linear-gradient(135deg,#00d4ff,#7b2fff,#00ff9d);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:1rem}
+#cbanner p{color:var(--muted);font-size:1.1rem;margin-bottom:2rem}
+#cclose{font-family:'Orbitron',monospace;font-size:.7rem;letter-spacing:.1em;background:transparent;border:1px solid var(--ga);color:var(--ga);padding:.6rem 1.5rem;border-radius:4px;cursor:pointer;transition:all .25s}
+#cclose:hover{background:rgba(0,212,255,.1);box-shadow:0 0 16px rgba(0,212,255,.4)}
+
+.cpce{position:fixed;pointer-events:none;z-index:99;animation:cfall linear forwards;border-radius:2px}
+@keyframes cfall{0%{transform:translateY(-10vh) rotate(0deg);opacity:1}100%{transform:translateY(110vh) rotate(720deg);opacity:0}}
+
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:rgba(255,255,255,.03)}
+::-webkit-scrollbar-thumb{background:rgba(0,212,255,.3);border-radius:3px}
+
+@media(max-width:600px){
+  #content{padding:.5rem .8rem 3rem}
+  #dash{gap:.8rem;padding:.7rem 1rem}
+  header{padding:2rem 1rem 1.5rem}
+  #snav{padding:1rem .8rem .2rem}
+  .qhdr{flex-wrap:wrap}
+  .qrt{flex-direction:row;align-items:center}
+}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+<div class="nebula n1"></div>
+<div class="nebula n2"></div>
+<div class="nebula n3"></div>
+
+<header>
+  <div class="badge">⚗ Science Olympiad · Class 8</div>
+  <h1>Complete Answer Key &amp; Marking Scheme</h1>
+  <div class="hmeta">
+    <span><span class="dot" style="background:#00d4ff"></span>Topics: Matter · Physical Quantities &amp; Measurement</span>
+    <span><span class="dot" style="background:#7b2fff"></span>Max Marks: 40</span>
+    <span><span class="dot" style="background:#ff6b35"></span>Time: 1.5 Hours</span>
+  </div>
+</header>
+
+<div id="dash">
+  <div class="pblock">
+    <div class="plabel">Questions Revealed <span id="pcnt">0 / 19</span></div>
+    <div class="pbwrap"><div class="pbfill" id="pbar"></div></div>
+  </div>
+  <div class="spill"><span class="snum" id="srev">0</span><span class="slbl">Revealed</span></div>
+  <div class="spill"><span class="snum" id="smrk">0</span><span class="slbl">Marks Seen</span></div>
+  <div class="spill"><span class="snum" id="srem">19</span><span class="slbl">Remaining</span></div>
+  <button id="ravbtn" onclick="revealAll()">⚡ Reveal All</button>
+</div>
+
+<nav id="snav">
+  <button class="stab active" data-s="all" onclick="filter('all',this)">All Sections</button>
+  <button class="stab" data-s="A" onclick="filter('A',this)">A · MCQ <small>(8 marks)</small></button>
+  <button class="stab" data-s="B" onclick="filter('B',this)">B · Short Answer <small>(10 marks)</small></button>
+  <button class="stab" data-s="C" onclick="filter('C',this)">C · Application <small>(12 marks)</small></button>
+  <button class="stab" data-s="D" onclick="filter('D',this)">D · Long Answer <small>(10 marks)</small></button>
+</nav>
+
+<div id="content"></div>
+
+<div id="cbanner">
+  <div style="font-size:4rem;margin-bottom:1rem">🏆</div>
+  <h2>All Answers Revealed!</h2>
+  <p>You've reviewed the complete answer key — all 19 questions, 40 marks.</p>
+  <button id="cclose" onclick="document.getElementById('cbanner').classList.remove('show')">Continue Reviewing</button>
+</div>
+
+<script>
+const QS = [
+  {id:1,sec:'A',marks:1,qc:'#00d4ff',
+   q:'A student measures the length of a metal rod four times: 12.3 cm, 12.4 cm, 12.3 cm, and 12.4 cm. The true length should be reported as:',
+   opts:['(A) 12.3 cm','(B) 12.4 cm','(C) 12.35 cm ✓','(D) 12.40 cm'],
+   ans:'(C) 12.35 cm',
+   exp:'The best estimate of the true value is the <strong>arithmetic mean</strong> of all trials.<br>Mean = (12.3 + 12.4 + 12.3 + 12.4) / 4 = 49.4 / 4 = <strong>12.35 cm</strong>.',
+   mks:['[1.0 Mark] Correct choice of option (C), with or without working.','[0.0 Marks] Any incorrect option selected.']},
+
+  {id:2,sec:'A',marks:1,qc:'#00d4ff',
+   q:'Two white powders P and Q are added to water. P forms a clear solution; Q remains permanently cloudy. The most fundamental difference is:',
+   opts:['(A) Difference in colour','(B) Difference in particle size ✓','(C) Difference in mass','(D) Difference in solubility temperature'],
+   ans:'(B) Difference in particle size',
+   exp:'Powder P forms a <strong>true solution</strong> — particles &lt;1 nm, no light scattering (clear). Powder Q stays as a suspension/colloid — particles &gt;1 nm scatter light via the <strong>Tyndall effect</strong> (permanently cloudy). Particle size is the fundamental physical distinction.',
+   mks:['[1.0 Mark] Correct choice of option (B).','[0.0 Marks] Any incorrect option selected.']},
+
+  {id:3,sec:'A',marks:1,qc:'#00d4ff',
+   q:'A block of ice at 0°C is sealed inside a perfectly insulated rigid container. After 2 hours, ice and water coexist at 0°C. Which is definitely TRUE?',
+   opts:['(A) External heat entered the container','(B) Total mass of contents increased','(C) The insulation was imperfect ✓','(D) The total volume of matter increased'],
+   ans:'(C) The insulation was imperfect',
+   exp:'Melting requires <strong>latent heat of fusion</strong>. For pure ice to melt, heat must have been absorbed — most logically from warm internal air and steel walls initially above 0°C. If pure ice melted, insulation must have been imperfect. Mass is conserved; volume decreases slightly when ice melts.',
+   mks:['[1.0 Mark] Correct choice of option (C).','[0.0 Marks] Any incorrect option selected.']},
+
+  {id:4,sec:'A',marks:1,qc:'#00d4ff',
+   q:'A beam balance and a spring balance are taken to the Moon (g = 1/6 of Earth\'s). Which statement is correct?',
+   opts:['(A) Both give the same reading as on Earth','(B) Beam balance unchanged; spring balance shows lower value ✓','(C) Spring balance unchanged; beam balance shows lower value','(D) Both give lower readings than on Earth'],
+   ans:'(B) Beam balance unchanged; spring balance shows a lower value',
+   exp:'A <strong>beam balance</strong> compares mass against known standard masses — gravity cancels (m₁g = m₂g ⟹ m₁ = m₂), so it measures true mass anywhere. A <strong>spring balance</strong> measures weight (W = mg); on the Moon g is 1/6 of Earth\'s, so the spring reading is 1/6 of its Earth value.',
+   mks:['[1.0 Mark] Correct choice of option (B).','[0.0 Marks] Any incorrect option selected.']},
+
+  {id:5,sec:'A',marks:1,qc:'#00d4ff',
+   q:'A gas is trapped in a perfectly rigid sealed container. The container is heated. Which property of the gas does NOT change?',
+   opts:['(A) Pressure','(B) Temperature','(C) Volume ✓','(D) Average kinetic energy of particles'],
+   ans:'(C) Volume',
+   exp:'A "perfectly rigid" container cannot expand/contract; "sealed" means no gas escapes. Therefore <strong>volume stays constant</strong>. Heating raises temperature (B), which increases average kinetic energy (D) and causes more forceful wall collisions, raising pressure (A).',
+   mks:['[1.0 Mark] Correct choice of option (C).','[0.0 Marks] Any incorrect option selected.']},
+
+  {id:6,sec:'A',marks:1,qc:'#00d4ff',
+   q:'A vernier calliper (LC = 0.1 mm) measures 18.4 mm. A ruler (LC = 1 mm) measures 18 mm. The ratio of absolute uncertainty (vernier : ruler) is:',
+   opts:['(A) 1:10 ✓','(B) 1:5','(C) 1:1','(D) 2:1'],
+   ans:'(A) 1:10',
+   exp:'Absolute uncertainty = least count of the instrument.<br>Vernier: 0.1 mm &nbsp;|&nbsp; Ruler: 1 mm<br>Ratio = 0.1 : 1 = <strong>1 : 10</strong>.',
+   mks:['[1.0 Mark] Correct choice of option (A).','[0.0 Marks] Any incorrect option selected.']},
+
+  {id:7,sec:'A',marks:1,qc:'#00d4ff',
+   q:'Camphor left in open air gradually disappears with no liquid observed. This change is:',
+   opts:['(A) Melting followed by evaporation','(B) Direct sublimation ✓','(C) Condensation','(D) Dissolution in atmospheric moisture'],
+   ans:'(B) Direct sublimation',
+   exp:'<strong>Sublimation</strong> is the direct phase transition from solid → gas, skipping the liquid state. Camphor is a volatile solid with weak van der Waals forces, allowing it to sublime slowly at room temperature in open air.',
+   mks:['[1.0 Mark] Correct choice of option (B).','[0.0 Marks] Any incorrect option selected.']},
+
+  {id:8,sec:'A',marks:1,qc:'#00d4ff',
+   q:'Which pair of physical quantities are BOTH vectors?',
+   opts:['(A) Mass and Weight','(B) Speed and Distance','(C) Velocity and Displacement ✓','(D) Temperature and Volume'],
+   ans:'(C) Velocity and Displacement',
+   exp:'Vectors have both magnitude AND direction. <strong>Displacement</strong> is the shortest straight-line distance in a specified direction. <strong>Velocity</strong> is speed in a specified direction. Mass, speed, distance, temperature, and volume are scalars. Weight is a vector but mass (in option A) is scalar.',
+   mks:['[1.0 Mark] Correct choice of option (C).','[0.0 Marks] Any incorrect option selected.']},
+
+  {id:9,sec:'B',marks:2,qc:'#7b2fff',
+   q:'A student claims: "When 50 mL of alcohol is mixed with 50 mL of water, the total volume of the mixture is less than 100 mL." Evaluate this claim using kinetic particle theory. Give TWO distinct points.',
+   opts:[],
+   ans:'The student\'s claim is CORRECT.',
+   exp:'<strong>Point 1 – Interparticle Spaces:</strong> According to kinetic theory, matter consists of discrete particles with empty spaces between them. Water molecules are smaller than alcohol molecules.<br><br><strong>Point 2 – Molecular Packing (Interdigitation):</strong> When mixed, smaller water molecules pack into the vacant interparticle spaces between larger alcohol molecules. Strong intermolecular forces (hydrogen bonding) draw them closer together, reducing the net volume below the theoretical 100 mL.',
+   mks:['[1.0 Mark] Claim is correct; matter consists of particles with interparticle spaces.','[1.0 Mark] Smaller particles fit into spaces of larger particles → volume contraction.']},
+
+  {id:10,sec:'B',marks:2,qc:'#7b2fff',
+   q:'Distinguish between accuracy and precision in measurement. A thermometer consistently reads 2°C higher than the true temperature for every reading. Is it accurate, precise, both, or neither? Justify fully.',
+   opts:[],
+   ans:'PRECISE, but NOT ACCURATE.',
+   exp:'<strong>Accuracy</strong> = closeness of a measured value to the true/accepted value.<br><strong>Precision</strong> = degree of reproducibility/consistency among repeated measurements (independent of truth).<br><br><strong>Precise:</strong> It records a perfectly consistent +2°C offset every reading → tightly clustered, highly reproducible results.<br><strong>Not Accurate:</strong> Every reading deviates systematically from the true value by +2°C — this is a systematic calibration error, not closeness to truth.',
+   mks:['[1.0 Mark] Clear definitions distinguishing accuracy (closeness to true value) from precision (reproducibility).','[1.0 Mark] "Precise but not accurate" with justification citing consistent +2°C systematic error.']},
+
+  {id:11,sec:'B',marks:2,qc:'#7b2fff',
+   q:'For each, state whether it is a physical or chemical change AND give one reason:\n(a) Dissolving copper sulphate in water\n(b) Burning of magnesium ribbon',
+   opts:[],
+   ans:'(a) Physical Change  ·  (b) Chemical Change',
+   exp:'<strong>(a) Dissolving CuSO₄ — Physical Change:</strong> No new substance is formed. Cu²⁺ and SO₄²⁻ ions merely disperse in water. Original crystals can be recovered by evaporation/crystallization — fully reversible.<br><br><strong>(b) Burning Mg ribbon — Chemical Change:</strong> A new substance, <strong>Magnesium Oxide (MgO)</strong>, is irreversibly formed: 2Mg + O₂ → 2MgO. Accompanied by intense light and heat emission.',
+   mks:['[1.0 Mark] "Physical Change" for (a) with valid reason (no new substance / reversible).','[1.0 Mark] "Chemical Change" for (b) with valid reason (new substance MgO / irreversible / exothermic).']},
+
+  {id:12,sec:'B',marks:2,qc:'#7b2fff',
+   q:'An irregularly shaped metal piece is available. Using only a ruler, a measuring cylinder with water, and a weighing balance, describe a step-by-step method to determine its density. List all measurements required.',
+   opts:[],
+   ans:'Use the water displacement method.',
+   exp:'<strong>Step 1 – Mass:</strong> Place dry metal piece on weighing balance; record mass m (grams).<br><strong>Step 2 – Initial Volume V₁:</strong> Pour water into cylinder; read water level V₁ at meniscus (mL).<br><strong>Step 3 – Final Volume V₂:</strong> Lower metal piece by string until fully submerged; record new level V₂ (mL).<br><strong>Step 4 – Calculate:</strong> Volume = V₂ − V₁ &nbsp;|&nbsp; Density = m ÷ (V₂ − V₁)<br><br><strong>Required measurements:</strong> m (mass), V₁ (initial water level), V₂ (final water level).',
+   mks:['[1.0 Mark] Logical procedure covering mass measurement and water displacement volume method.','[1.0 Mark] Listing all three measurements (m, V₁, V₂) and stating the density equation.']},
+
+  {id:13,sec:'B',marks:2,qc:'#7b2fff',
+   q:'Explain why gases are highly compressible while solids are not, using interparticle forces and spaces. Predict: if a gas were compressed until its particles just touched, what would happen to its compressibility?',
+   opts:[],
+   ans:'Compressibility depends on interparticle spaces and forces.',
+   exp:'<strong>Gases — Highly Compressible:</strong> Exceptionally large interparticle spaces (particles far apart) and negligible attractive forces → applying external pressure easily reduces these spaces → <strong>highly compressible</strong>.<br><br><strong>Solids — Incompressible:</strong> Particles tightly packed in rigid lattice with minimal free space and very strong interparticle attractive forces → virtually no room to force particles closer → <strong>highly incompressible</strong>.<br><br><strong>Prediction — Compressibility drops to near zero:</strong> Once particles touch, all free space is eliminated. Further compression encounters strong <em>electrostatic repulsive forces</em> between electron clouds, resisting any volume reduction.',
+   mks:['[1.0 Mark] Contrasting large spaces + weak forces (gas) vs. minimal spaces + strong forces (solid).','[1.0 Mark] Predicting compressibility → zero when particles touch; citing disappearance of free space / electrostatic repulsion.']},
+
+  {id:14,sec:'C',marks:3,qc:'#ff6b35',
+   q:'A scientist places dry ice (solid CO₂) in an open container at room temperature. The container becomes lighter over time, but no liquid is found.\n(a) Name the change of state and the condition allowing it at atmospheric pressure.\n(b) Define latent heat. Is it absorbed or released? Explain.\n(c) A white foggy cloud appears above the container. What is it? How does it form? (Hint: it is NOT CO₂.)',
+   opts:[],
+   ans:'(a) Sublimation  (b) Latent heat is absorbed  (c) Condensed water droplets',
+   exp:'<strong>(a) Sublimation:</strong> CO₂ cannot exist as stable liquid at 1 atm — its triple point pressure is 5.11 atm. Above −78.5°C at atmospheric pressure, solid CO₂ transitions directly to gas.<br><br><strong>(b) Latent heat</strong> = heat energy absorbed or released during a phase change at constant temperature. Here, <strong>latent heat of sublimation is absorbed</strong> from surroundings to break intermolecular forces in the solid CO₂ crystal lattice.<br><br><strong>(c) White fog = condensed liquid water droplets</strong> (NOT CO₂ gas, which is invisible). Escaping cold CO₂ gas dramatically cools surrounding air below its dew point, causing atmospheric water vapour to condense into visible water droplets.',
+   mks:['[1.0 Mark] "Sublimation" + liquid CO₂ unstable at 1 atm / room temp above sublimation threshold.','[1.0 Mark] Latent heat correctly defined + identified as absorbed to break intermolecular forces.','[1.0 Mark] Fog identified as condensed water droplets + cold CO₂ cools air below dew point.']},
+
+  {id:15,sec:'C',marks:3,qc:'#ff6b35',
+   q:'A metal sphere: mass = 400 g, volume = 50 cm³. Lowered into a cylinder showing 200 mL of water.\n(a) Calculate the density. Show all working.\n(b) What will the new cylinder reading be? Justify.\n(c) A classmate claims the sphere will float. Using density of water = 1 g/cm³, prove or disprove.',
+   opts:[],
+   ans:'(a) 8 g/cm³  (b) 250 mL  (c) DISPROVED — sphere sinks',
+   exp:'<strong>(a) Density:</strong><br>Density = m / V = 400 g / 50 cm³ = <strong>8 g/cm³</strong><br><br><strong>(b) New reading:</strong><br>Since 8 g/cm³ &gt; 1 g/cm³, sphere sinks completely. Displaced volume = sphere volume = 50 cm³ = 50 mL.<br>New reading = 200 + 50 = <strong>250 mL</strong>.<br><br><strong>(c) Claim DISPROVED:</strong><br>An object floats only if density ≤ fluid density. Since 8 g/cm³ >> 1 g/cm³, gravitational force exceeds maximum buoyant force. The sphere sinks.',
+   mks:['[1.0 Mark] Density formula, substitution, correct answer 8 g/cm³ with units.','[1.0 Mark] Correct answer 250 mL, justified by sphere sinking and displacing 50 mL.','[1.0 Mark] Explicit disproof with density comparison 8 > 1 g/cm³, citing floatation principle.']},
+
+  {id:16,sec:'C',marks:3,qc:'#ff6b35',
+   q:'Students measure the same length — A (metre scale, LC=1 mm)→5.3 cm; B (vernier, LC=0.1 mm)→5.28 cm; C (screw gauge, LC=0.01 mm)→5.284 cm. True length = 5.283 cm.\n(a) Which measurement is most precise? Reason.\n(b) Which is most accurate? Reason.\n(c) Student A insists 5.3 cm = 5.300 cm. Is this valid? Explain using significant figures.',
+   opts:[],
+   ans:'(a) Student C  (b) Student C  (c) INVALID claim',
+   exp:'<strong>(a) Most Precise — Student C (5.284 cm):</strong> Precision depends on the least count. Student C\'s screw gauge (LC = 0.01 mm = 0.001 cm) has the finest resolution, enabling measurements to 3 decimal places in cm.<br><br><strong>(b) Most Accurate — Student C (5.284 cm):</strong><br>|Error A| = |5.3 − 5.283| = 0.017 cm<br>|Error B| = |5.28 − 5.283| = 0.003 cm<br>|Error C| = |5.284 − 5.283| = <strong>0.001 cm</strong> ← smallest<br><br><strong>(c) Claim INVALID:</strong><br>• 5.3 cm → 2 significant figures → uncertainty ±0.1 cm (between 5.2–5.4 cm)<br>• 5.300 cm → 4 significant figures → uncertainty ±0.001 cm (between 5.299–5.301 cm)<br>They are mathematically equal but physically convey different levels of measurement certainty.',
+   mks:['[1.0 Mark] Student C identified as most precise; explained via smallest least count / finest resolution.','[1.0 Mark] Student C most accurate; absolute error calculation showing minimum deviation (0.001 cm).','[1.0 Mark] Claim invalid; explained via significant figures and measurement uncertainty/tolerance.']},
+
+  {id:17,sec:'C',marks:3,qc:'#ff6b35',
+   q:'An ice cube at 0°C is placed in a sealed, airtight, thermally insulated steel box. After 30 minutes, ice is partially melted — no external heat source involved.\n(a) Identify the source of energy responsible. Explain clearly.\n(b) Temperature stays at 0°C during melting. Where does energy go? Name the phenomenon.\n(c) If the box were opened in a vacuum, would melting be faster, slower, or the same? Explain.',
+   opts:[],
+   ans:'(a) Internal warm air & steel walls  (b) Latent Heat of Fusion  (c) SLOWER',
+   exp:'<strong>(a) Energy Source:</strong> Warm air trapped inside at sealing + the steel box walls (initially at room temperature). Heat flows spontaneously from warmer internal components → 0°C ice via conduction and convection, causing partial melting until internal thermal equilibrium at 0°C.<br><br><strong>(b) Latent Heat of Fusion:</strong> Absorbed heat does <em>not</em> increase kinetic energy of molecules (no temperature rise). Instead it breaks <strong>intermolecular bonds</strong> within the ice crystal lattice, converting solid → liquid. This is <strong>Latent Heat of Fusion</strong>.<br><br><strong>(c) In a Vacuum — SLOWER:</strong> Air provides efficient heat transfer via gaseous conduction and convection. Removing all air eliminates these pathways; only weak thermal radiation and minimal direct contact conduction remain → much slower heat transfer → slower melting.',
+   mks:['[1.0 Mark] Internal warm air + steel walls as source; heat flow via conduction/convection to equilibrium.','[1.0 Mark] Energy breaks intermolecular bonds rather than raising temperature; correctly named "Latent Heat of Fusion".','[1.0 Mark] Predicts "Slower"; vacuum removes air, eliminating gaseous conduction and convection.']},
+
+  {id:18,sec:'D',marks:5,qc:'#00ff9d',
+   q:'A newly discovered liquid "Xylonite": density = 0.6 g/cm³, boiling point = 65°C, immiscible with water. Poured into a beaker of water.\n(a) Will Xylonite float or sink? Justify using density values.\n(b) Sketch and label the layer arrangement in the beaker.\n(c) A sample is heated from 25°C to 80°C. Describe all changes of state and energy changes at each stage.\n(d) Suggest one physical separation method. Name the property exploited.\n(e) Define "mixture." State whether Xylonite + water forms one. Give two reasons.',
+   opts:[],
+   ans:'(a) FLOAT  (b) Xylonite above, water below  (c) Three stages  (d) Separating funnel  (e) YES — heterogeneous mixture',
+   exp:'<strong>(a) Float:</strong> Xylonite density (0.6 g/cm³) &lt; water density (1.0 g/cm³), and it is immiscible → floats at the top surface.<br><br><strong>(b) Layer Arrangement:</strong><div class="diagram">  +------------------------------------------+\n  |   ==================================   |\n  |    XYLONITE LAYER (ρ = 0.6 g/cm³)     |\n  |   ==================================   |\n  |   ----------------------------------   |  ← liquid–liquid interface\n  |   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   |\n  |      WATER LAYER (ρ = 1.0 g/cm³)      |\n  |   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   |\n  +------------------------------------------+</div><strong>(c) Thermal Analysis 25°C → 80°C:</strong><br>• <em>Stage 1 (25°C → 65°C) – Heating Liquid:</em> Xylonite absorbs sensible heat; kinetic energy of molecules increases; temperature rises steadily. No phase change.<br>• <em>Stage 2 (At 65°C) – Boiling/Vaporization:</em> Temperature stays constant at 65°C. All absorbed heat = <strong>Latent Heat of Vaporization</strong>, used to break intermolecular forces. Liquid → Vapour.<br>• <em>Stage 3 (65°C → 80°C) – Heating Gas:</em> Vapour continues absorbing heat; kinetic energy rises; temperature climbs from 65°C to 80°C.<br><br><strong>(d) Separation — Separating Funnel:</strong> Exploits <em>density difference and immiscibility</em>. (Alternative: Distillation — exploits boiling point difference: 65°C vs. 100°C.)<br><br><strong>(e) Mixture Definition & Application:</strong><br>A mixture = two or more substances physically combined, without chemical bonding, each retaining its own chemical identity.<br>Yes — forms a <strong>heterogeneous mixture</strong>.<br>1. No new chemical substance created; visible separate layers; separable by physical methods (separating funnel).<br>2. Each component retains original properties (water freezes at 0°C; Xylonite retains density 0.6 g/cm³ and BP 65°C).',
+   mks:['[1.0 Mark] Correct "float" prediction with density comparison 0.6 g/cm³ < 1.0 g/cm³.','[1.0 Mark] Neat diagram with Xylonite correctly above water, both layers labeled with interface.','[1.0 Mark] All three stages detailed: sensible heating, boiling at 65°C (latent heat), and gas heating.','[1.0 Mark] Appropriate separation technique (separating funnel/distillation) matched to correct physical property.','[1.0 Mark] Correct definition of mixture; heterogeneous mixture confirmed with two valid scientific reasons.']},
+
+  {id:19,sec:'D',marks:5,qc:'#00ff9d',
+   q:'"Aarav fills a measuring cylinder to 40 mL with water and lowers an irregularly shaped pebble on a string. The water level rises to 57 mL. He places the pebble on a digital balance and records: 46.8 g, 46.9 g, and 46.8 g over three trials."\n(a) Calculate the volume of the pebble. Show working.\n(b) Calculate the density with correct units. Show all steps.\n(c) Best estimate of mass from the three trials? Justify your choice.\n(d) Why does Aarav use a string to lower the pebble? How does it improve accuracy?\n(e) Aarav\'s classmate says this method would not work for a piece of chalk. Give a scientifically valid reason.',
+   opts:[],
+   ans:'(a) 17 cm³  (b) 2.75 g/cm³  (c) 46.83 g  (d) Prevents splash  (e) Chalk is porous',
+   exp:'<strong>(a) Volume:</strong><br>V₁ = 40 mL, V₂ = 57 mL<br>Volume = V₂ − V₁ = 57 − 40 = <strong>17 mL = 17 cm³</strong><br><br><strong>(b) Density:</strong><br>Best mass = (46.8 + 46.9 + 46.8) ÷ 3 = 140.5 ÷ 3 = 46.83 g<br>Density = 46.83 ÷ 17 = <strong>2.75 g/cm³</strong><br><br><strong>(c) Best Mass Estimate = 46.83 g:</strong><br>The arithmetic mean minimises random errors from environmental fluctuations, air currents, and sensor variations across trials.<br><br><strong>(d) Purpose of the String:</strong><br>The string lowers the pebble slowly and smoothly, preventing free-fall splash. Dropping would eject water, making V₂ artificially low → underestimated volume → overestimated density. The string eliminates this error.<br><br><strong>(e) Chalk is Porous:</strong><br>Chalk contains hundreds of microscopic air pockets. When submerged, water fills these internal pores by capillary action, entering the interior rather than being displaced outward. This makes V₂ lower than expected, severely underestimating chalk\'s true volume → inaccurate density.',
+   mks:['[1.0 Mark] Step-by-step subtraction (57 − 40) = 17 mL/cm³ with correct units.','[1.0 Mark] Density equation, correct substitution, answer 2.75 g/cm³ with units.','[1.0 Mark] Mean = 46.83 g, justified by minimising random experimental errors.','[1.0 Mark] String prevents splash; connected to how splash causes erroneous low V₂ → overestimated density.','[1.0 Mark] Chalk porous/absorbent; water fills internal pores causing false underestimated displacement volume.']}
+];
+
+const SEC = {
+  A:{label:'Section A — Multiple Choice Questions',marks:'8 Marks (1 mark each)',color:'#00d4ff'},
+  B:{label:'Section B — Short Answer Questions',marks:'10 Marks (2 marks each)',color:'#7b2fff'},
+  C:{label:'Section C — Application & Reasoning',marks:'12 Marks (3 marks each)',color:'#ff6b35'},
+  D:{label:'Section D — Long Answer / Problem Solving',marks:'10 Marks (5 marks each)',color:'#00ff9d'},
+};
+
+const revealed = new Set();
+const TOTAL = QS.length;
+
+function buildAll(){
+  const root = document.getElementById('content');
+  let html = '';
+  let lastSec = null;
+  let groupOpen = false;
+  for(const q of QS){
+    if(q.sec !== lastSec){
+      if(groupOpen) html += '</div>'; // close previous section group
+      const m = SEC[q.sec];
+      html += `<div class="secgrp" id="sg-${q.sec}">`;
+      html += `<div class="sechdr" style="--sc2:${m.color}"><div class="sechdr-line"></div><h2>${m.label}</h2><span class="smbadge">${m.marks}</span></div>`;
+      groupOpen = true;
+      lastSec = q.sec;
+    }
+    html += renderCard(q);
+  }
+  if(groupOpen) html += '</div>';
+  root.innerHTML = html;
+}
+
+function renderCard(q){
+  const opts = q.opts.map(o=>{
+    const hl = o.includes('✓');
+    return `<div class="opt${hl?' hl':''}">${o.replace(' ✓','')}</div>`;
+  }).join('');
+  const mks = q.mks.map(m=>{
+    const v = m.match(/\[([^\]]+)\]/)?.[1]||'';
+    const t = m.replace(/\[[^\]]+\]\s*/,'');
+    return `<div class="mpt"><span class="mval">[${v}]</span><span>${t}</span></div>`;
+  }).join('');
+  const qtxt = q.q.replace(/\n/g,'<br>');
+  return `<div class="qcard" id="c${q.id}" style="--qc:${q.qc}" data-sec="${q.sec}">
+  <div class="qaccent"></div>
+  <div class="qhdr">
+    <div class="qnum">Q${q.id}</div>
+    <div class="qtxt">${qtxt}${opts}</div>
+    <div class="qrt">
+      <div class="qmk">${q.marks} mark${q.marks>1?'s':''}</div>
+      <button class="sbtn" id="b${q.id}" onclick="toggle(${q.id},event)"><span id="bt${q.id}">Show Answer</span></button>
+    </div>
+  </div>
+  <div class="qans" id="a${q.id}">
+    <div class="qans-inner">
+      <div class="albl">✓ Answer</div>
+      <div class="atxt">${q.ans}</div>
+      <div class="elbl">⚡ Explanation</div>
+      <div class="etxt">${q.exp}</div>
+      <div class="mlbl">📋 Marking Scheme</div>
+      <div class="msch">${mks}</div>
+    </div>
+  </div>
+</div>`;
+}
+
+function toggle(id, e){
+  e && e.stopPropagation();
+  const card = document.getElementById('c'+id);
+  const ans = document.getElementById('a'+id);
+  const btext = document.getElementById('bt'+id);
+  const open = ans.classList.contains('open');
+  if(!open){
+    ans.classList.add('open');
+    card.classList.add('revealed');
+    btext.textContent = 'Hide Answer';
+    if(!revealed.has(id)){
+      revealed.add(id);
+      if(e) burst(e.clientX, e.clientY, card.style.getPropertyValue('--qc'));
+      updateProgress();
+    }
+  } else {
+    ans.classList.remove('open');
+    card.classList.remove('revealed');
+    btext.textContent = 'Show Answer';
+  }
+}
+
+function updateProgress(){
+  const n = revealed.size;
+  const marks = [...revealed].reduce((s,id)=>{const q=QS.find(x=>x.id===id);return s+(q?q.marks:0)},0);
+  document.getElementById('pcnt').textContent = `${n} / ${TOTAL}`;
+  document.getElementById('pbar').style.width = `${(n/TOTAL)*100}%`;
+  document.getElementById('srev').textContent = n;
+  document.getElementById('smrk').textContent = marks;
+  document.getElementById('srem').textContent = TOTAL - n;
+  if(n === TOTAL) setTimeout(showCompletion, 700);
+}
+
+function revealAll(){
+  QS.forEach(q=>{
+    const ans = document.getElementById('a'+q.id);
+    const card = document.getElementById('c'+q.id);
+    const bt = document.getElementById('bt'+q.id);
+    if(!ans.classList.contains('open')){
+      ans.classList.add('open');
+      card.classList.add('revealed');
+      bt.textContent = 'Hide Answer';
+      revealed.add(q.id);
+    }
+  });
+  updateProgress();
+  confetti();
+}
+
+function filter(sec, btn){
+  document.querySelectorAll('.stab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.secgrp').forEach(sg=>{
+    sg.classList.toggle('hidden', sec !== 'all' && sg.id !== 'sg-'+sec);
+  });
+}
+
+function burst(cx,cy,color){
+  const wrap = document.createElement('div');
+  wrap.className = 'burst';
+  wrap.style.cssText = `left:${cx}px;top:${cy}px`;
+  for(let i=0;i<12;i++){
+    const p = document.createElement('div');
+    p.className = 'bp';
+    const a = (i/12)*Math.PI*2;
+    const d = 40+Math.random()*40;
+    p.style.cssText = `background:${color};--dx:${Math.cos(a)*d}px;--dy:${Math.sin(a)*d}px;animation-delay:${Math.random()*0.08}s`;
+    wrap.appendChild(p);
+  }
+  document.body.appendChild(wrap);
+  setTimeout(()=>wrap.remove(), 900);
+}
+
+function showCompletion(){
+  document.getElementById('cbanner').classList.add('show');
+  confetti();
+}
+
+function confetti(){
+  const colors = ['#00d4ff','#7b2fff','#ff6b35','#00ff9d','#fff','#ffea00','#ff4da6'];
+  for(let i=0;i<140;i++){
+    const el = document.createElement('div');
+    el.className = 'cpce';
+    el.style.cssText = `left:${Math.random()*100}vw;width:${4+Math.random()*8}px;height:${8+Math.random()*14}px;background:${colors[Math.floor(Math.random()*colors.length)]};animation-duration:${2+Math.random()*3}s;animation-delay:${Math.random()*1.5}s`;
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(), 6000);
+  }
+}
+
+// Stars
+(function(){
+  const c = document.getElementById('stars');
+  const ctx = c.getContext('2d');
+  let stars = [];
+  function resize(){ c.width=window.innerWidth; c.height=window.innerHeight; }
+  function init(){ stars=[]; for(let i=0;i<220;i++) stars.push({x:Math.random()*c.width,y:Math.random()*c.height,r:Math.random()*1.4+0.3,o:Math.random(),sp:Math.random()*0.003+0.001}); }
+  function draw(){
+    ctx.clearRect(0,0,c.width,c.height);
+    stars.forEach(s=>{ s.o+=s.sp; if(s.o>1||s.o<0)s.sp*=-1; ctx.beginPath(); ctx.arc(s.x,s.y,s.r,0,Math.PI*2); ctx.fillStyle=`rgba(200,230,255,${s.o*0.8})`; ctx.fill(); });
+    requestAnimationFrame(draw);
+  }
+  resize(); init(); draw();
+  window.addEventListener('resize',()=>{ resize(); init(); });
+})();
+
+buildAll();
+</script>
+</body>
+</html>
